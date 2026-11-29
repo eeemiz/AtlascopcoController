@@ -1,0 +1,24 @@
+--------------Existing system-------------------------
+DI - 10  Terminal (24vdc) + 8 keypad
+DO - 9 Terminal + 4 led indicator
+AI - 1 Pressure + 1 Temperature RTD (Air outlet) + 1 Temperature sensor, dew-point (Full Feature) + 1 Temperature sensor, ambient (Full Feature)
+
+-----------Current proposal----------------------------
+Digital Input - DI - 10 Terminal (24vdc) + 8 keypad
+Digital Output - DO - 9 Terminal for relay + 4 led indicator
+Analog Input - AI - 1 Pressure transmitter (4 to 20ma)+ 1 Temperature RTD (Air outlet)
+Modbus - 1 connection
+3.5 Inch TFT Display
+
+
+
+
+MCU: ESP32-WROOM-32
+---+I/O Expander #1: MCP23017 → 9 relay + 4 LED
+---+I/O Expander #2: MCP23017 → 10 DI
+---+Display: 3.5" 480×320 ILI9488 SPI
+---+Touch: XPT2046 SPI
+---+RTD: MAX31865 + PT100/PT1000
+---+Pressure: ADS1115 + 150 Ω shunt + 4–20 mA
+---+Modbus: RS-485 transceiver + UART2
+---+Keypad: 4×2 matrix
